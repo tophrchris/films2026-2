@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "repository": "films2026-2",
+  "assets": {
+    "research/films/09020cc466d1bef914b08c62b3d1fa690a49b5bd37e40e8c27b57c9cd87a890f/selene/layers.mp4": {
+      "sha256": "09020cc466d1bef914b08c62b3d1fa690a49b5bd37e40e8c27b57c9cd87a890f",
+      "bytes": 6694262
+    },
+    "research/films/2cdda9f5feddd391d92aa60f14b88000674601e8f8f078b6e9873c23fa70fa31/selene/scrub/M45-9x16-clean.mp4": {
+      "sha256": "2cdda9f5feddd391d92aa60f14b88000674601e8f8f078b6e9873c23fa70fa31",
+      "bytes": 27651583
+    },
+    "research/films/31e466dc9026b7d0aa6b6738a72ec371d122ccb2361811dc59202dab9c5606f9/selene/M45-9x16-annotated.mp4": {
+      "sha256": "31e466dc9026b7d0aa6b6738a72ec371d122ccb2361811dc59202dab9c5606f9",
+      "bytes": 63692681
+    },
+    "research/films/36abe51c4d1dcf979f392c7aa0a60ec722d7a1d8cd05be7e2f0ef08f4c315659/selene/M45-4x5-annotated.mp4": {
+      "sha256": "36abe51c4d1dcf979f392c7aa0a60ec722d7a1d8cd05be7e2f0ef08f4c315659",
+      "bytes": 83568494
+    },
+    "research/films/3ac3efd3aabc81481e73c5f595c7a342ba49b93ad97ea80e5e1b25f0853d7c5c/selene/scrub/M45-4x5-clean.mp4": {
+      "sha256": "3ac3efd3aabc81481e73c5f595c7a342ba49b93ad97ea80e5e1b25f0853d7c5c",
+      "bytes": 37188635
+    },
+    "research/films/483ff1041c4515b984501e608a7d1e30b4797f9a9cc142144548a78dabc1e2b8/selene/M45-4x5-clean.mp4": {
+      "sha256": "483ff1041c4515b984501e608a7d1e30b4797f9a9cc142144548a78dabc1e2b8",
+      "bytes": 85486141
+    },
+    "research/films/5be47d4564eb5dfa2e1b19dc29fd741795833eac9e921d223c786ebc2dd34729/selene/M45-16x9-annotated.mp4": {
+      "sha256": "5be47d4564eb5dfa2e1b19dc29fd741795833eac9e921d223c786ebc2dd34729",
+      "bytes": 58155280
+    },
+    "research/films/65b1eca43d95c3d567e3592889175fa0131c3cd6106c5b07595972d2a73733ed/selene/scrub/M45-9x16-annotated.mp4": {
+      "sha256": "65b1eca43d95c3d567e3592889175fa0131c3cd6106c5b07595972d2a73733ed",
+      "bytes": 29815773
+    },
+    "research/films/65c32347b164eb6ae6797dd989ce652e6d638349c50fa0bc7bdd83c662e4ce72/selene/scrub/M45-16x9-clean.mp4": {
+      "sha256": "65c32347b164eb6ae6797dd989ce652e6d638349c50fa0bc7bdd83c662e4ce72",
+      "bytes": 31262944
+    },
+    "research/films/6c9985b45cf41a7e7c577eb70d5e06e33b3d9abf011650c5dd81849743cd3fbb/selene/M45-9x16-clean.mp4": {
+      "sha256": "6c9985b45cf41a7e7c577eb70d5e06e33b3d9abf011650c5dd81849743cd3fbb",
+      "bytes": 66663126
+    },
+    "research/films/7ffb18812d0cea247a4d48297bc20a0e2f0eb44dc7581c8136ae0cc2b7eb76ea/selene/scrub/M45-16x9-annotated.mp4": {
+      "sha256": "7ffb18812d0cea247a4d48297bc20a0e2f0eb44dc7581c8136ae0cc2b7eb76ea",
+      "bytes": 34098352
+    },
+    "research/films/8db120aa085bfb9590f2d423d66d87c49b5c46c5844cc0bce87c1db116c3131f/selene/scrub/M45-4x5-annotated.mp4": {
+      "sha256": "8db120aa085bfb9590f2d423d66d87c49b5c46c5844cc0bce87c1db116c3131f",
+      "bytes": 40999265
+    },
+    "research/films/f5a16f00276e5d39e40e018c3454b16d1d2664d29d5a25cb92729e718868d4c6/selene/M45-16x9-clean.mp4": {
+      "sha256": "f5a16f00276e5d39e40e018c3454b16d1d2664d29d5a25cb92729e718868d4c6",
+      "bytes": 60927085
+    }
+  }
+}
